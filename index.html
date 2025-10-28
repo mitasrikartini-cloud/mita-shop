@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Kerudung Cantika</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fffafc; margin: 0; }
+    header { background-color: #e91e63; color: white; text-align: center; padding: 1em 0; }
+    .produk { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+    .item {
+      background: white; border: 1px solid #ddd; border-radius: 10px;
+      width: 220px; margin: 10px; padding: 10px; text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    img { width: 200px; border-radius: 10px; }
+    button {
+      background: #e91e63; color: white; border: none; padding: 10px 15px;
+      border-radius: 5px; cursor: pointer;
+    }
+    button:hover { background: #c2185b; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Toko Kerudung Cantika</h1>
+  <p>Kerudung cantik, nyaman, dan elegan!</p>
+</header>
+
+<section class="produk">
+  <div class="item">
+    <img src="kerudung1.jpg" alt="Kerudung Paris">
+    <h3>Kerudung Paris Premium</h3>
+    <p>Rp 45.000</p>
+    <button>Beli Sekarang</button>
+  </div>
+
+  <div class="item">
+    <img src="kerudung2.jpg" alt="Kerudung Pashmina">
+    <h3>Pashmina Ceruty</h3>
+    <p>Rp 55.000</p>
+    <button>Beli Sekarang</button>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll("button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      alert("Terima kasih sudah memesan! Admin akan segera menghubungi kamu 💕");
+    });
+  });
+</script>
+
+</body>
+</html>
